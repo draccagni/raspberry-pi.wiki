@@ -1,5 +1,1 @@
-# Setup environment
-
-* OS and other tools
-
-* C=64 development tools
+This wiki has the purpose to collect information about how to configure a Raspberry Pi as an effective PC. 
