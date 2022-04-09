@@ -1,5 +1,3 @@
-# Setup C=64 development environment
-
 ### VIC
 
 First of all, download last source tarball from https://vice-emu.sourceforge.io/ (at the moment is [vice-3.6.1.tar.gz](https://sourceforge.net/projects/vice-emu/files/releases/vice-3.6.1.tar.gz/download)).
