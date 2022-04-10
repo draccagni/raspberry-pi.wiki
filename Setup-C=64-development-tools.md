@@ -38,11 +38,7 @@ Edit `.bashrc` file and add `PATH=$PATH:/opt/vice/src`
 * https://forums.raspberrypi.com/viewtopic.php?t=264621
 
 
-### DASM (suggested)
-
-Downalod executable from https://dasm-assembler.github.io/
-
-### ACME Cross-Assembler (deprecated)
+### ACME Cross-Assembler
 
 Download source code from https://sourceforge.net/p/acme-crossass/code-0/HEAD/tree/trunk/ (last version is 0.97)
 
@@ -61,5 +57,11 @@ sudo make
 ```
 
 Edit `.bashrc` file and add `PATH=$PATH:/opt/acme/src`
+
+
+### DASM
+
+Download executable from https://dasm-assembler.github.io/
+
 
 
