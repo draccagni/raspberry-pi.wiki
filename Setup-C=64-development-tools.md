@@ -40,7 +40,7 @@ Edit `.bashrc` file and add `PATH=$PATH:/opt/vice/src`
 
 ### DASM (suggested)
 
-You can use [DASM] (https://dasm-assembler.github.io/) also available for Rasperry Pi.
+Downalod executable from https://dasm-assembler.github.io/
 
 ### ACME Cross-Assembler (deprecated)
 
