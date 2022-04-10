@@ -56,3 +56,9 @@ sudo make
 ```
 
 Edit `.bashrc` file and add `PATH=$PATH:/opt/acme/src`
+
+# DASM (suggested)
+
+Alternatively you can use [DASM] (https://dasm-assembler.github.io/) also available for Rasperry Pi.
+
+
