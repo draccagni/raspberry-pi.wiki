@@ -37,7 +37,12 @@ Edit `.bashrc` file and add `PATH=$PATH:/opt/vice/src`
 * https://programitalia.wordpress.com/2018/08/04/pi-vice-emu/
 * https://forums.raspberrypi.com/viewtopic.php?t=264621
 
-### ACME Cross-Assembler
+
+### DASM (suggested)
+
+You can use [DASM] (https://dasm-assembler.github.io/) also available for Rasperry Pi.
+
+### ACME Cross-Assembler (deprecated)
 
 Download source code from https://sourceforge.net/p/acme-crossass/code-0/HEAD/tree/trunk/ (last version is 0.97)
 
@@ -56,9 +61,5 @@ sudo make
 ```
 
 Edit `.bashrc` file and add `PATH=$PATH:/opt/acme/src`
-
-# DASM (suggested)
-
-Alternatively you can use [DASM] (https://dasm-assembler.github.io/) also available for Rasperry Pi.
 
 
